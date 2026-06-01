@@ -4,7 +4,7 @@ pubDatetime: 2026-05-14T06:53:31Z
 modDatetime: 2026-05-14T06:53:31Z
 title: erfluteのデスクトップ版（0.1.0）をリリースしました！
 featured: false
-draft: true
+draft: false
 tags:
   - others
 canonicalURL: https://dissection.skai273.dev/posts/2026/05/15/release-erflute-0.1.0
@@ -23,6 +23,7 @@ description: description
 Java/Web界隈ではご存知の人も多いかもしれませんが、もともとeclipse pluginとして動くER図作成ツールとして人気のあったOSSです。  
 jfluteさんがERMasterという元ツールをフォークして作成されたもので、dbfluteというORマッパーの関連ツールという位置づけになっています。  
 [eclipse版erfluteの公式ドキュメント](https://dbflute.seasar.org/ja/manual/function/helper/erflute/index.html)
+![eclipse版erflute](https://dbflute.seasar.org/data/snapshot/helper/erflute/erflute-introduction-overview-snapshot.png)
 
 見た目はシンプルですが、DDL出力、カーディナリティ表現、Outline検索、仮想ダイアグラムなど、DB設計の業務で必要な機能は十分に揃っているのが特徴です。  
 大規模なアプリケーションでも使用されていた実績があり、自分が新卒で入社した会社の現場でも使用していました。  
@@ -59,6 +60,10 @@ Windows、MacOS、Linuxのそれぞれのインストーラーを配布してい
 表示デザインはeclipse版のerfluteとかなり近い形にしました。  
 Self-Relationshipやカージナリティの表示もカバーしています。  
 
+<video autoplay loop muted playsinline>
+  <source src="/assets/2026/06/01/release-erflute-0.1.0/open-erm.mp4" type="video/mp4">
+</video>
+
 またeclipse版erfluteにはなかった機能として、マウスやトラックパッドの操作により画面移動や画面の拡大縮小が行えるようになりました。  
 既存よりも直感的にダイアグラムを閲覧することが出来ます。  
 
@@ -67,8 +72,15 @@ Self-Relationshipやカージナリティの表示もカバーしています。
 下記操作によりそれぞれのダイアログが表示されます。
 - Table Information  
 該当テーブルのヘッダー部分をダブルクリック。
-- Relationship Information
+<video autoplay loop muted playsinline>
+  <source src="/assets/2026/06/01/release-erflute-0.1.0/show-table-info-dialog.mp4" type="video/mp4">
+</video>
+
+- Relationship Information  
 該当リレーションをダブルクリック。
+<video autoplay loop muted playsinline>
+  <source src="/assets/2026/06/01/release-erflute-0.1.0/show-relation-info-dialog.mp4" type="video/mp4">
+</video>
 
 これらを持ってテーブルとリレーションに関する最低限の情報はほとんど閲覧ができるようになっています。  
 
