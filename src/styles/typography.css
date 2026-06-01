@@ -31,6 +31,30 @@
       @apply wrap-break-word text-foreground decoration-dashed underline-offset-4 hover:text-accent focus-visible:no-underline;
     }
 
+    .github-repo-card {
+      @apply my-6 block rounded-lg border border-border bg-muted/25 p-4 no-underline transition-colors hover:border-accent hover:bg-muted/40 hover:text-foreground;
+    }
+
+    .github-repo-card__header {
+      @apply flex items-center gap-2;
+    }
+
+    .github-repo-card__icon {
+      @apply h-5 w-5 shrink-0 stroke-current stroke-2;
+    }
+
+    .github-repo-card__name {
+      @apply min-w-0 wrap-break-word text-base font-semibold text-accent;
+    }
+
+    .github-repo-card__description {
+      @apply mt-2 block text-sm leading-6 text-foreground;
+    }
+
+    .github-repo-card__meta {
+      @apply mt-3 block text-xs font-medium text-foreground/70;
+    }
+
     ul {
       @apply overflow-x-clip;
     }
